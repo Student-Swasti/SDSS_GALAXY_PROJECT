@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prediction Result</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #232526, #414345);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .result-box {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 2em 3em;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      text-align: center;
+      animation: slideIn 1.2s ease;
+    }
+
+    @keyframes slideIn {
+      0% { transform: scale(0.8); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 0.5em;
+    }
+
+    p {
+      font-size: 1.3em;
+      margin: 1em 0;
+    }
+
+    .galaxy-type {
+      font-weight: bold;
+      font-size: 1.5em;
+      color: #00d8ff;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 1.5em;
+      padding: 0.6em 1.2em;
+      background-color: #00c6ff;
+      border-radius: 8px;
+      color: white;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    a:hover {
+      background-color: #0072ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="result-box">
+    <h1>Prediction Result:</h1>
+    <p>Galaxy Type: <span class="galaxy-type">{{ result }}</span></p>
+    <a href="/">Back to Home</a>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head><title>Prediction Result</title></head>
+<body>
+  <h2>Prediction Result:</h2>
+  <p>Galaxy Type: {{ result }}</p>
+  <a href="/">Back to Home</a>
+</body>
+</html> -->

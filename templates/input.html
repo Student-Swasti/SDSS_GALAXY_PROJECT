@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDSS Galaxy Classifier</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #141e30, #243b55);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; transform: translateY(-20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 0.5em;
+      animation: slideDown 1s ease-in-out;
+    }
+
+    @keyframes slideDown {
+      0% { transform: translateY(-100px); opacity: 0; }
+      100% { transform: translateY(0); opacity: 1; }
+    }
+
+    .form-container {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 2em;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      max-width: 400px;
+      width: 100%;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    label {
+      display: block;
+      margin-top: 1em;
+      font-size: 1em;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 0.5em;
+      margin-top: 0.3em;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 1em;
+    }
+
+    input[type="submit"] {
+      margin-top: 2em;
+      background-color: #00c6ff;
+      color: #fff;
+      border: none;
+      padding: 0.7em 1.5em;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #0072ff;
+    }
+
+    a {
+      margin-top: 1em;
+      color: #a0e9fd;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <h1>SDSS Galaxy Classifier</h1>
+  <div class="form-container">
+    <form action="/predict" method="POST">
+      <label for="u">Ultraviolet Brightness (u):</label>
+      <input type="text" id="u" name="u" required />
+
+      <label for="g">Green Light Brightness (g):</label>
+      <input type="text" id="g" name="g" required />
+
+      <label for="r">Red Light Brightness (r):</label>
+      <input type="text" id="r" name="r" required />
+
+      <label for="i">Infrared Brightness (Near - i):</label>
+      <input type="text" id="i" name="i" required />
+
+      <label for="z">Infrared Brightness (Far - z):</label>
+      <input type="text" id="z" name="z" required />
+
+      <input type="submit" value="Predict Galaxy Type" />
+    </form>
+  </div>
+  <a href="/">Back to Home</a>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head><title>Enter Galaxy Data</title></head>
+<body>
+  <h2>Enter Galaxy Parameters</h2>
+  <form action="/predict" method="POST">
+  <label>Ultraviolet Brightness (u):</label>
+  <input type="text" name="u"><br><br>
+
+  <label>Green Light Brightness (g):</label>
+  <input type="text" name="g"><br><br>
+
+  <label>Red Light Brightness (r):</label>
+  <input type="text" name="r"><br><br>
+
+  <label>Infrared Brightness (Near - i):</label>
+  <input type="text" name="i"><br><br>
+
+  <label>Infrared Brightness (Far - z):</label>
+  <input type="text" name="z"><br><br>
+
+  <input type="submit" value="Predict Galaxy Type">
+</form>
+</body>
+</html> -->
